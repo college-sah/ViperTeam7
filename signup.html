@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - TruEdu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome 6 Free CDN (solid icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <a href="index.html">TruEdu</a>
+    </div>
+
+    <nav class="menu" id="menu">
+        <ul>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="courses.html" class="nav-link">Courses</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+    </nav>
+
+    <div class="nav-auth">
+        <a href="login.html" class="auth-btn">Login</a>
+        <a href="signup.html" class="auth-btn signup active">Sign Up</a>
+    </div>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<section class="auth-section">
+    <div class="auth-container signup-container">
+        <div class="auth-header">
+            <h2>Create Account</h2>
+            <p>Join TruEdu and start learning today</p>
+        </div>
+
+        <form class="auth-form" id="signupForm">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstName">First Name</label>
+                    <input type="text" id="firstName" name="firstName" placeholder="Prajit" required>
+                    <span class="error-message" id="firstNameError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="lastName">Last Name</label>
+                    <input type="text" id="lastName" name="lastName" placeholder="Devkota" required>
+                    <span class="error-message" id="lastNameError"></span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="signupEmail">Email Address</label>
+                <input type="email" id="signupEmail" name="email" placeholder="Enter Your Email" required>
+                <span class="error-message" id="emailError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter Phone Number" required>
+                <span class="error-message" id="phoneError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="signupPassword">Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="signupPassword" name="password" placeholder="Create a strong password" required>
+                    <button type="button" class="toggle-password" id="toggleSignupPassword" aria-label="Toggle password visibility">
+                        <i class="fas fa-eye-slash eye-icon"></i>
+                    </button>
+                </div>
+                <span class="error-message" id="passwordError"></span>
+                <div class="password-strength" id="passwordStrength"></div>
+            </div>
+
+            <div class="form-group">
+                <label for="confirmPassword">Confirm Password</label>
+                <div class="password-wrapper">
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your password" required>
+                    <button type="button" class="toggle-password" id="toggleConfirmPassword" aria-label="Toggle password visibility">
+                        <i class="fas fa-eye-slash eye-icon"></i>
+                    </button>
+                </div>
+                <span class="error-message" id="confirmPasswordError"></span>
+            </div>
+
+            <div class="form-group">
+                <label for="userType">I am a</label>
+                <select id="userType" name="userType" class="form-select" required>
+                    <option value="">Select your role</option>
+                    <option value="student">Student</option>
+                    <option value="professional">Professional</option>
+                    <option value="teacher">Teacher/Instructor</option>
+                </select>
+            </div>
+
+            <div class="form-options">
+                <label class="checkbox-wrapper">
+                    <input type="checkbox" id="terms" required>
+                    <span class="checkmark"></span>
+                    I agree to the <a href="#">Terms & Conditions</a>
+                </label>
+            </div>
+
+            <div class="form-options">
+                <label class="checkbox-wrapper">
+                    <input type="checkbox" id="newsletter">
+                    <span class="checkmark"></span>
+                    Send me updates about new courses and offers
+                </label>
+            </div>
+
+            <button type="submit" class="auth-submit-btn">
+                Create Account
+                <span class="btn-arrow">→</span>
+            </button>
+        </form>
+
+        <div class="auth-footer">
+            <p>Already have an account? <a href="login.html">Login</a></p>
+        </div>
+
+        <div class="divider">
+            <span>or continue with</span>
+        </div>
+
+        <div class="social-login">
+            <button class="social-btn google">
+                <span class="social-icon"><img src="https://cdn-icons-png.flaticon.com/128/281/281764.png" height="20px" width="20px" alt=""></span>
+                Google
+            </button>
+            <button class="social-btn facebook">
+                <span class="social-icon"><img src="https://cdn-icons-png.flaticon.com/128/5968/5968764.png" height="20px" width="20px" alt=""></span>
+                Facebook
+            </button>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h2 class="footer-logo">TruEdu</h2>
+            <p class="footer-description">Empowering students worldwide with high-quality online education and practical skills.</p>
+        </div>
+        
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>Email: viper@truedu.com</p>
+            <p>Phone: +977-9769801247</p>
+            <p>Address: Biratnagar, Nepal</p>
+        </div>
+        
+        <div class="social-section">
+            <h3>Follow Us</h3>
+            <p style="margin-bottom: 15px; opacity: 0.8;">Stay connected with us on social media for updates and announcements.</p>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank" class="social-link facebook" title="Facebook"><img src="https://cdn-icons-png.flaticon.com/128/15047/15047435.png" width="40px" height="40px" alt=""></a>
+                <a href="https://instagram.com" target="_blank" class="social-link instagram" title="Instagram"><img src="https://cdn-icons-png.flaticon.com/128/3955/3955024.png" width="40px" height="40px" alt=""></a>
+                <a href="https://twitter.com" target="_blank" class="social-link twitter" title="Twitter"><img src="https://cdn-icons-png.flaticon.com/128/3670/3670151.png" width="40px" height="40px" alt=""></a>
+                <a href="https://youtube.com" target="_blank" class="social-link youtube" title="YouTube"><img src="https://cdn-icons-png.flaticon.com/128/3670/3670147.png" width="40px" height="40px" alt=""></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 TruEdu. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="signup.js"></script>
+<!-- If you have other shared scripts like hamburger menu, etc. -->
+<script src="index.js"></script>
+
+</body>
+</html>

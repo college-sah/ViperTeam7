@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - TruEdu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <a href="index.html">TruEdu</a>
+    </div>
+
+    <nav class="menu" id="menu">
+        <ul>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="courses.html" class="nav-link active">Courses</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+    </nav>
+
+    <div class="nav-auth">
+        <a href="login.html" class="auth-btn">Login</a>
+        <a href="signup.html" class="auth-btn signup">Sign Up</a>
+    </div>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<section class="page-header courses-header">
+    <h1>Our Courses</h1>
+    <p>Explore our wide range of courses designed to boost your skills and advance your career</p>
+</section>
+
+<section class="courses-section">
+    <div class="course-filters">
+        <button class="filter-btn active" data-filter="all">All Courses</button>
+        <button class="filter-btn" data-filter="programming">Programming</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="business">Business</button>
+        <button class="filter-btn" data-filter="marketing">Marketing</button>
+    </div>
+
+    <div class="courses-grid">
+        <div class="course-card" data-category="programming">
+            <div class="course-image"><img src="https://cdn-icons-png.flaticon.com/128/1051/1051277.png" alt=""></div>
+            <div class="course-content">
+                <span class="course-tag">Programming</span>
+                <h3>Complete Web Development</h3>
+                <p>Learn HTML, CSS, JavaScript, React, Node.js and build modern websites.</p>
+                <div class="course-meta">
+                    <span class="rating">⭐ 4.8 (120 reviews)</span>
+                    <span class="duration">⏱ 12 weeks</span>
+                </div>
+                <button class="course-btn">View Course</button>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="design">
+            <div class="course-image"><img src="https://cdn-icons-png.flaticon.com/128/5968/5968705.png" alt=""></div>
+            <div class="course-content">
+                <span class="course-tag">Design</span>
+                <h3>UI/UX Design Mastery</h3>
+                <p>Master Figma, Adobe XD, and design stunning user interfaces.</p>
+                <div class="course-meta">
+                    <span class="rating">⭐ 4.9 (85 reviews)</span>
+                    <span class="duration">⏱ 8 weeks</span>
+                </div>
+                <button class="course-btn">View Course</button>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="business">
+            <div class="course-image"><img src="https://cdn-icons-png.flaticon.com/128/2041/2041643.png" alt=""></div>
+            <div class="course-content">
+                <span class="course-tag">Business</span>
+                <h3>Business Analytics</h3>
+                <p>Learn data analysis, visualization, and business intelligence tools.</p>
+                <div class="course-meta">
+                    <span class="rating">⭐ 4.7 (65 reviews)</span>
+                    <span class="duration">⏱ 10 weeks</span>
+                </div>
+                <button class="course-btn">View Course</button>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="marketing">
+            <div class="course-image"><img src="https://cdn-icons-png.flaticon.com/128/2977/2977790.png" alt=""></div>
+            <div class="course-content">
+                <span class="course-tag">Marketing</span>
+                <h3>Digital Marketing Pro</h3>
+                <p>Master SEO, social media marketing, and grow your online presence.</p>
+                <div class="course-meta">
+                    <span class="rating">⭐ 4.6 (95 reviews)</span>
+                    <span class="duration">⏱ 6 weeks</span>
+                </div>
+                <button class="course-btn">View Course</button>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="programming">
+            <div class="course-image"><img src="https://cdn-icons-png.flaticon.com/128/5968/5968350.png" alt=""></div>
+            <div class="course-content">
+                <span class="course-tag">Programming</span>
+                <h3>Python for Beginners</h3>
+                <p>Start your programming journey with Python from scratch.</p>
+                <div class="course-meta">
+                    <span class="rating">⭐ 4.9 (200 reviews)</span>
+                    <span class="duration">⏱ 8 weeks</span>
+                </div>
+                <button class="course-btn">View Course</button>
+            </div>
+        </div>
+
+        <div class="course-card" data-category="design">
+            <div class="course-image"><img src="https://cdn-icons-png.flaticon.com/128/6979/6979672.png" alt=""></div>
+            <div class="course-content">
+                <span class="course-tag">Design</span>
+                <h3>Video Editing Masterclass</h3>
+                <p>Learn professional video editing with Premiere Pro and After Effects.</p>
+                <div class="course-meta">
+                    <span class="rating">⭐ 4.8 (70 reviews)</span>
+                    <span class="duration">⏱ 10 weeks</span>
+                </div>
+                <button class="course-btn">View Course</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h2 class="footer-logo">TruEdu</h2>
+            <p class="footer-description">Empowering students worldwide with high-quality online education and practical skills.</p>
+        
+        </div>
+        
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>Email: viper@truedu.com</p>
+            <p>Phone: +977-9769801247</p>
+            <p>Address: Biratnagar, Nepal</p>
+        </div>
+        
+        <div class="social-section">
+            <h3>Follow Us</h3>
+            <p style="margin-bottom: 15px; opacity: 0.8;">Stay connected with us on social media for updates and announcements.</p>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank" class="social-link facebook" title="Facebook"><img src="https://cdn-icons-png.flaticon.com/128/15047/15047435.png" width="40px" height="40px" alt=""></a>
+                <a href="https://instagram.com" target="_blank" class="social-link instagram" title="Instagram"><img src="https://cdn-icons-png.flaticon.com/128/3955/3955024.png" width="40px" height="40px" alt=""></a>
+                <a href="https://twitter.com" target="_blank" class="social-link twitter" title="Twitter"><img src="https://cdn-icons-png.flaticon.com/128/3670/3670151.png" width="40px" height="40px" alt=""></a>
+                <a href="https://youtube.com" target="_blank" class="social-link youtube" title="YouTube"><img src="https://cdn-icons-png.flaticon.com/128/3670/3670147.png" width="40px" height="40px" alt=""></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 TruEdu. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="index.js"></script>
+<script src="courses.js"></script>
+</body>
+</html>

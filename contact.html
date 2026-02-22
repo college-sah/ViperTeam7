@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - TruEdu</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">
+        <a href="index.html">TruEdu</a>
+    </div>
+
+    <nav class="menu" id="menu">
+        <ul>
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="courses.html" class="nav-link">Courses</a></li>
+            <li><a href="resources.html" class="nav-link">Resources</a></li>
+            <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+        </ul>
+    </nav>
+
+    <div class="nav-auth">
+        <a href="login.html" class="auth-btn">Login</a>
+        <a href="signup.html" class="auth-btn signup">Sign Up</a>
+    </div>
+
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</header>
+
+<section class="page-header contact-header">
+    <h1>Contact Us</h1>
+    <p>Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+</section>
+
+<section class="contact-section">
+    <div class="contact-container">
+        <div class="contact-info">
+            <div class="contact-item">
+                <div class="contact-icon"><img src="https://cdn-icons-png.flaticon.com/128/3178/3178158.png" height="52px" width="52px"></div>
+                <div class="contact-details">
+                    <h4>Email</h4>
+                    <p>viper@truedu.com</p>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <div class="contact-icon"><img src="https://cdn-icons-png.flaticon.com/128/5585/5585846.png" height="52px" width="52px"></div>
+                <div class="contact-details">
+                    <h4>Phone</h4>
+                    <p>+977-9769801247</p>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <div class="contact-icon"><img src="https://cdn-icons-png.flaticon.com/128/11662/11662942.png" height="52px" width="52px"></div>
+                <div class="contact-details">
+                    <h4>Address</h4>
+                    <p>Biratnagar, Nepal</p>
+                </div>
+            </div>
+            
+            <div class="contact-item">
+                <div class="contact-icon"><img src="https://cdn-icons-png.flaticon.com/128/818/818149.png" height="52px" width="52px"></div>
+                <div class="contact-details">
+                    <h4>Hours</h4>
+                    <p>Sun - Fri: 9AM - 6PM</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="contact-form-container">
+            <form class="contact-form" id="contactForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="contactName">Your Name</label>
+                        <input type="text" id="contactName" name="name" placeholder="John Doe" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contactEmail">Email Address</label>
+                        <input type="email" id="contactEmail" name="email" placeholder="john@example.com" required>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="contactSubject">Subject</label>
+                    <input type="text" id="contactSubject" name="subject" placeholder="How can we help?" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="contactMessage">Message</label>
+                    <textarea id="contactMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                </div>
+                
+                <button type="submit" class="contact-submit-btn">
+                    Send Message
+                    <span class="btn-arrow">→</span>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-brand">
+            <h2 class="footer-logo">TruEdu</h2>
+            <p class="footer-description">Empowering students worldwide with high-quality online education and practical skills.</p>
+        
+        </div>
+        
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p>Email: viper@truedu.com</p>
+            <p>Phone: +977-9769801247</p>
+            <p>Address: Biratnagar, Nepal</p>
+        </div>
+        
+        <div class="social-section">
+            <h3>Follow Us</h3>
+            <p style="margin-bottom: 15px; opacity: 0.8;">Stay connected with us on social media for updates and announcements.</p>
+            <div class="social-links">
+                <a href="https://facebook.com" target="_blank" class="social-link facebook" title="Facebook"><img src="https://cdn-icons-png.flaticon.com/128/15047/15047435.png" width="40px" height="40px" alt=""></a>
+                <a href="https://instagram.com" target="_blank" class="social-link instagram" title="Instagram"><img src="https://cdn-icons-png.flaticon.com/128/3955/3955024.png" width="40px" height="40px" alt=""></a>
+                <a href="https://twitter.com" target="_blank" class="social-link twitter" title="Twitter"><img src="https://cdn-icons-png.flaticon.com/128/3670/3670151.png" width="40px" height="40px" alt=""></a>
+                <a href="https://youtube.com" target="_blank" class="social-link youtube" title="YouTube"><img src="https://cdn-icons-png.flaticon.com/128/3670/3670147.png" width="40px" height="40px" alt=""></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>© 2026 TruEdu. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="index.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>
